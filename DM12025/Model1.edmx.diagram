@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="50e14e13f46a4cb5a426551d70186446" Name="Diagram1">
+        <EntityTypeShape EntityType="OleinikDBModel.Bookings" Width="1.5" PointX="4.25" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.BookingService" Width="1.5" PointX="6.875" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.Guest" Width="1.5" PointX="0.5" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.Rooms" Width="1.5" PointX="0.5" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.Service" Width="1.5" PointX="3.125" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.Staff" Width="1.5" PointX="0.75" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="OleinikDBModel.sysdiagrams" Width="1.5" PointX="6.75" PointY="5" IsExpanded="true" />
+        <AssociationConnector Association="OleinikDBModel.FK_Bookings_Guest" ManuallyRouted="false" />
+        <AssociationConnector Association="OleinikDBModel.FK_Bookings_Rooms" ManuallyRouted="false" />
+        <AssociationConnector Association="OleinikDBModel.FK_Bookings_Staff" ManuallyRouted="false" />
+        <AssociationConnector Association="OleinikDBModel.FK_BookingService_Bookings" ManuallyRouted="false" />
+        <AssociationConnector Association="OleinikDBModel.FK_BookingService_Service" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
